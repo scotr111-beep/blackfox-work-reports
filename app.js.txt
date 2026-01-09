@@ -1,0 +1,32 @@
+document.getElementById("app").innerHTML = `
+  <h1>Work Report</h1>
+
+  <h2>Details</h2>
+  <input placeholder="Engineer"><br><br>
+  <input placeholder="Site"><br><br>
+
+  <h2>Time & Travel</h2>
+  A Start service<br>
+  <input type="time"><br><br>
+  B Arrival site<br>
+  <input type="time"><br><br>
+  C Depart site<br>
+  <input type="time"><br><br>
+  D End service<br>
+  <input type="time"><br><br>
+
+  <button>Calculate</button>
+
+  <h2>Work Performed</h2>
+  <textarea rows="6" style="width:100%"></textarea>
+
+  <h2>Photos</h2>
+  <input type="file" accept="image/*" capture="environment" multiple>
+
+  <h2>Signature</h2>
+  <p>(Signature pad comes next)</p>
+
+  <br>
+  <button>Save Draft</button>
+  <button>Mark Complete</button>
+`;
